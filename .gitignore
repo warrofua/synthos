@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+/local vlm files
+# Virtual environments
+.venv
+.cursor/rules/system.mdc
+.DS_Store
+/self models
+/memories
